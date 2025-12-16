@@ -1,0 +1,7 @@
+{
+  "name": "HURE CORE",
+  "description": "A multi-tenant Micro-SaaS Staff Management Platform featuring onboarding, shift scheduling, attendance tracking, and AI-powered HR assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
